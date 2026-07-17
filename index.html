@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Eko Edu Wisata Mangrove Tapak, Tugurejo Semarang. Kawasan konservasi pesisir hasil swadaya warga, tempat untuk edukasi, susur sungai dan perahu, dan penanaman mangrove.">
+        <title>Eko Edu Wisata Mangrove Tapak</title>
+        
+        <!-- Tambahkan baris kode Favicon tepat di sini -->
+        <link rel="icon" type="image/jpeg" href="assets/img/logo.jpeg">
+        
+        <link rel="stylesheet" href="css/style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    </head>
+<body>
+
+    <header id="navbar">
+        <div class="logo">
+            <img src="assets/img/logo.jpeg" alt="Logo Tapak" class="nav-logo">
+            EkoEduWisata Mangrove Tapak
+        </div>
+        
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#beranda" class="active">Beranda</a></li>
+                <li><a href="#cerita-tapak">Cerita Tapak</a></li>
+                <li><a href="#jelajah">Jelajahi Kawasan</a></li>
+                <li><a href="#konservasi">Konservasi & Data</a></li>
+                <li><a href="#kunjungan">Info Kunjungan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="beranda">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('assets/img/slider-1.jpeg');"></div>
+            <div class="slide" style="background-image: url('assets/img/slider-2.jpeg');"></div>
+            <div class="slide" style="background-image: url('assets/img/slider-3.jpeg');"></div>
+            <div class="slide" style="background-image: url('assets/img/slider-4.jpeg');"></div>
+            <div class="slide" style="background-image: url('assets/img/slider-5.jpeg');"></div>
+        </div>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content reveal">
+            <h1>Dari Lahan Tercemar, Kami Tumbuhkan Hutan yang Hidup.</h1>
+            <p>Mangrove Tapak — 310 hektare kawasan konservasi pesisir hasil swadaya warga Tugurejo, Semarang, sejak akhir 1990-an.</p>
+            <div class="hero-buttons">
+                <a href="#jelajah" class="btn btn-primary">Jelajahi Kawasan →</a>
+                <a href="#cerita-tapak" class="btn btn-outline">Baca Kisah Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="urgency" id="urgency">
+        <div class="container reveal">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <!-- Tambahkan atribut data-decimal untuk angka desimal -->
+                    <h3><span class="counter" data-target="0.8" data-decimal="true">0</span> km</h3>
+                    <p>Garis pantai yang tergerus abrasi</p>
+                </div>
+                <div class="stat-card">
+                    <h3><span class="counter" data-target="65">0</span>%</h3>
+                    <p>Sisa luas Pulau Tirang dari ukuran aslinya</p>
+                </div>
+                <div class="stat-card">
+                    <h3><span class="counter" data-target="447">0</span></h3>
+                    <p>Individu burung tercatat dari <strong>38 spesies</strong></p>
+                </div>
+                <div class="stat-card">
+                    <h3><span class="counter" data-target="7">0</span></h3>
+                    <p>Jenis mangrove yang direhabilitasi warga</p>
+                </div>
+            </div>
+            
+            <p class="stats-footer">Setiap angka di atas bukan sekadar data — ini alasan kenapa warga Tapak memilih menanam, bukan menyerah. Setiap kunjungan Anda ikut menjaga cerita itu tetap berlanjut.</p>
+        </div>
+    </section>
+
+    <section class="quick-nav">
+        <!-- Hapus class 'reveal' di baris ini -->
+        <div class="container"> 
+            <div class="nav-cards-grid" id="stagger-container">
+                <!-- Tambahkan class 'stagger-card' di tiap <a> -->
+                <a href="#cerita-tapak" class="nav-card stagger-card">
+                    <div class="nav-icon">🌱</div>
+                    <h4>Cerita Tapak</h4>
+                    <p>Dari limbah menjadi kanopi hijau</p>
+                </a>
+                <a href="#jelajah" class="nav-card stagger-card">
+                    <div class="nav-icon">🚣</div>
+                    <h4>Jelajahi Kawasan</h4>
+                    <p>Susur sungai dan perahu, trekking, tanam bibit</p>
+                </a>
+                <a href="#konservasi" class="nav-card stagger-card">
+                    <div class="nav-icon">🐦</div>
+                    <h4>Konservasi & Data</h4>
+                    <p>38 spesies burung, dan lebih banyak lagi</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cerita-tapak" id="cerita-tapak">
+        <div class="container reveal">
+            <h2 class="section-title text-center">Kami Tidak Mewarisi Hutan Ini — Kami Menanamnya.</h2>
+            <p class="cerita-intro text-center">
+                Dusun Tapak, Tugurejo, dulu adalah kawasan yang terdampak limbah industri. Tidak ada proyek besar, tidak ada dana instansi yang datang lebih dulu — yang ada hanya warga yang memutuskan pesisir mereka layak diselamatkan.
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Akhir 1990-an</h3>
+                        <p>Warga mulai menanam bibit mangrove secara swadaya di lahan yang rusak, tanpa dukungan teknis maupun pendanaan resmi.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2000-an – 2010-an</h3>
+                        <p>Rehabilitasi berjalan perlahan, dipimpin oleh inisiatif warga pesisir yang peduli pada benteng alami mereka.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Agustus 2015</h3>
+                        <p>Kelompok sadar wisata terbentuk resmi, menandai lahirnya <strong>Komunitas PRENJAK</strong> (Perkumpulan Pemuda Peduli Alam Tapak).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Hari Ini</h3>
+                        <p>Sekitar 260 hektare kawasan aktif dikelola untuk edukasi dan konservasi, dari total hamparan mangrove Tugurejo yang membentang hingga 310 hektare.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tambahkan ID cerita-akhiran-container sebagai pembungkus -->
+            <div id="cerita-akhiran-container">
+                
+                <div class="profil-komunitas">
+                    <!-- Tambahkan class 'reveal-card' di sini -->
+                    <div class="profil-card reveal-card">
+                        <img src="assets/img/logo.jpeg" alt="Komunitas PRENJAK" class="profil-img">
+                        <h4>Komunitas PRENJAK</h4>
+                        <p>Perkumpulan pemuda lokal yang menjaga kawasan sehari-hari — memandu pengunjung, merawat jalur susur, dan menjadi wajah digital Tapak ke dunia luar.</p>
+                    </div>
+                </div>
+
+                <!-- Tambahkan class 'reveal-quote' di sini -->
+                <blockquote class="kutipan-warga reveal-quote">
+                    "Kami sangat prihatin melihat pesisir Semarang yang perlahan tergerus oleh penurunan muka tanah dan ancaman rob. Namun, menyerah bukanlah pilihan. Bertahan di Tapak mengajarkan kami satu hal: kunci utama dalam merawat alam adalah konsistensi. Kini, tantangan iklim, darurat sampah, dan banjir bukan lagi masalah satu pihak. Kami mengajak seluruh elemen masyarakat—mari turun tangan dan bergerak bersama."
+                    
+                    <!-- Tambahkan nama tokoh di bawah kutipan agar lebih otentik -->
+                    <span style="display: block; margin-top: 20px; font-size: 1.1rem; font-weight: 700; color: var(--hijau-zamrud); font-style: normal;">
+                        — Kevin, Komunitas PRENJAK
+                    </span>
+                </blockquote>
+
+            </div>
+
+            <p class="cerita-penutup text-center">
+                Tapak bukan tujuan wisata yang dibangun dari nol oleh investor. Ia dibangun dari tangan warga yang menolak menyerah pada lahan yang rusak — dan hari ini, hutan itu balas menjaga mereka.
+            </p>
+        </div>
+    </section>
+
+    <section class="jelajah" id="jelajah">
+        <div class="container reveal">
+            <h2 class="section-title text-center">Tiga Cara Menyatu dengan Tapak</h2>
+            <p class="section-subtitle text-center">Temukan pengalaman pesisir yang otentik. Hubungi pengelola untuk menyesuaikan jadwal dan aktivitas Anda.</p>
+            
+            <div class="activity-grid">
+                <div class="activity-card">
+                    <div class="activity-icon">🚣</div>
+                    <h3>Susur Sungai dan Perahu</h3>
+                    <p>Menyusuri kanal menuju Pulau Tirang, saksikan langsung sisa pulau yang kini tinggal seperempat dari luas aslinya akibat abrasi — pengingat nyata kenapa konservasi ini penting.</p>
+                    <a href="https://wa.me/6289647477117?text=Halo%20Komunitas%20PRENJAK,%20saya%20ingin%20bertanya%20jadwal%20untuk%20Susur%20Perahu..." target="_blank" class="btn-text">Hubungi pengelola untuk jadwal →</a>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-icon">🚶</div>
+                    <h3>Trekking Kawasan Mangrove</h3>
+                    <p>Berjalan di atas pematang tambak di antara akar mangrove, melewati titik-titik pengamatan burung air yang menjadi rumah bagi puluhan spesies.</p>
+                    <a href="https://wa.me/6289647477117?text=Halo%20Komunitas%20PRENJAK,%20saya%20ingin%20bertanya%20jadwal%20untuk%20Trekking..." target="_blank" class="btn-text">Hubungi pengelola untuk jadwal →</a>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-icon">🌱</div>
+                    <h3>Tanam Bibit Mangrove</h3>
+                    <p>Ikut menanam bibit dari salah satu jenis mangrove yang tumbuh di sini — kontribusi langsung, bukan simbolis.</p>
+                    <a href="https://wa.me/6289647477117?text=Halo%20Komunitas%20PRENJAK,%20saya%20tertarik%20untuk%20kegiatan%20Tanam%20Bibit..." target="_blank" class="btn-text">Hubungi pengelola untuk jadwal →</a>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>⚠️ Perhatian: Kondisi Perairan</h4>
+                <p>Aktivitas susur sungai dan perahu sangat dipengaruhi pasang surut. Selalu pastikan jadwal Anda sesuai dengan kondisi perairan.</p>
+                <a href="https://maritim.bmkg.go.id/" target="_blank" class="btn btn-outline-dark">Cek Prakiraan BMKG (Semarang-Demak)</a>
+            </div>
+
+            <div class="text-center" style="margin-top: 40px;">
+                <p style="font-weight: 600; margin-bottom: 15px;">Ingin tahu kegiatan mana yang cocok untuk rombongan Anda?</p>
+                <a href="https://wa.me/6289647477117?text=Halo%20Komunitas%20PRENJAK,%20saya%20ingin%20berkonsultasi%20untuk%20kegiatan%20rombongan..." target="_blank" class="btn btn-primary">Chat WhatsApp Pengelola →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="konservasi" id="konservasi">
+        <div class="container reveal">
+            <h2 class="section-title text-center text-light">Angka yang Berbicara Lebih Jujur dari Klaim</h2>
+            
+            <!-- Beri ID untuk memicu animasi kotak berurutan -->
+            <div class="data-split" id="konservasi-stagger-container">
+                
+                <!-- Kotak 1: Tambahkan class konservasi-stagger-card -->
+                <div class="data-box krisis-box konservasi-stagger-card">
+                    <h3>Krisis Abrasi</h3>
+                    <p>Kenaikan muka air laut dan abrasi telah menggerus garis pantai kawasan ini sejauh <strong><span class="counter" data-target="0.8" data-decimal="true">0</span> kilometer</strong>. Pulau Tirang, tujuan populer susur sungai dan perahu, kini tersisa hanya <strong><span class="counter" data-target="65">0</span>%</strong> dari luas aslinya.</p>
+                </div>
+                
+                <!-- Kotak 2: Tambahkan class konservasi-stagger-card -->
+                <div class="data-box hayati-box konservasi-stagger-card">
+                    <h3>Habitat Burung Air</h3>
+                    <p>Tapak tercatat sebagai habitat penting bagi burung air, dengan data terverifikasi:</p>
+                    <div class="bird-stats">
+                        <!-- Masukkan angka ke dalam span class counter -->
+                        <div class="b-stat"><span class="counter" data-target="447">0</span>Individu</div>
+                        <div class="b-stat"><span class="counter" data-target="38">0</span>Spesies</div>
+                        <div class="b-stat"><span class="counter" data-target="21">0</span>Famili</div>
+                        <div class="b-stat"><span class="counter" data-target="10">0</span>Ordo</div>
+                    </div>
+                    <p class="mt-15"><em>Berapa banyak yang bisa Anda kenali saat berkunjung? Bawa binokular Anda.</em></p>
+                </div>
+            </div>
+
+            <div class="mangrove-gallery">
+                <h3>7 Jenis Mangrove yang Direhabilitasi Warga</h3>
+                <!-- Tambahkan ID mangrove-stagger-container -->
+                <div class="mangrove-grid" id="mangrove-stagger-container">
+                    
+                    <!-- Tambahkan class mangrove-stagger-card di setiap m-card -->
+                    <div class="m-card mangrove-stagger-card">
+                        <img src="assets/img/rhizophora-mucronata.jpg" alt="Rhizophora mucronata">
+                        <p>Rhizophora Mucronata</p>
+                    </div>
+                    <div class="m-card mangrove-stagger-card">
+                        <img src="assets/img/rhizophora-apiculata.jpg" alt="Rhizophora apiculata">
+                        <p>Rhizophora Apiculata</p>
+                    </div>
+                    <div class="m-card mangrove-stagger-card">
+                        <img src="assets/img/rhizophora-stylosa.jpg" alt="Rhizophora stylosa">
+                        <p>Rhizophora Stylosa</p>
+                    </div>
+                    <div class="m-card mangrove-stagger-card">
+                        <img src="assets/img/avicennia-marina.jpg" alt="Avicennia marina">
+                        <p>Avicennia Marina</p>
+                    </div>
+                    <div class="m-card mangrove-stagger-card">
+                        <img src="assets/img/avicennia-alba.jpg" alt="Avicennia alba">
+                        <p>Avicennia Alba</p>
+                    </div>
+                    <div class="m-card mangrove-stagger-card">
+                        <img src="assets/img/bruguiera-gymnorhiza.jpg" alt="Bruguiera">
+                        <p>Bruguiera Gymnorhiza</p>
+                    </div>
+                    <div class="m-card mangrove-stagger-card">
+                        <img src="assets/img/sonneratia-alba.jpg" alt="Sonneratia">
+                        <p>Sonneratia Alba</p>
+                    </div>
+                </div>
+                <p class="mangrove-note" style="margin-top: 20px;">Total kawasan mangrove Tugurejo membentang hingga 310 hektare, dengan sekitar 260 hektare dikelola aktif untuk kegiatan edukasi dan wisata oleh warga.</p>
+            </div>
+
+            <!-- Mulai: Peta Sebaran Kerapatan Mangrove -->
+            <div class="peta-konservasi reveal" style="margin-top: 80px; text-align: center; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 60px;">
+                <h3 style="color: var(--putih); margin-bottom: 15px; font-size: 1.8rem;">Peta Sebaran Kerapatan Mangrove (2026)</h3>
+                <p style="color: var(--hijau-lembut); margin-bottom: 30px; font-style: italic;">Ketuk peta untuk memperbesar hasil pemetaan citra satelit.</p>
+                
+                <div class="map-container" style="max-width: 900px; margin: 0 auto;">
+                    <!-- Pastikan file gambar ini berada di folder assets/img/ -->
+                    <img src="assets/img/1Peta Sebaran Kerapatan Mangrove.png" alt="Peta Sebaran Kerapatan Mangrove" class="peta-img" id="peta-trigger">
+                </div>
+            </div>
+            <!-- Selesai: Peta Sebaran Kerapatan Mangrove -->
+
+            <p class="cerita-penutup text-center text-light" style="margin-top: 50px; color: var(--putih);">
+                Data ini bukan untuk dipamerkan — tapi untuk diverifikasi. Setiap kunjungan Anda adalah saksi langsung atas kerja konservasi yang nyata.
+            </p>
+        </div>
+    </section>
+
+    <section class="galeri" id="galeri">
+        <div class="container reveal">
+            <h2 class="section-title text-center">Yang Terekam dari Tapak</h2>
+            <p class="section-subtitle text-center" style="margin-bottom: 40px;">Dari kepak sayap burung air hingga tangan warga yang menanam bibit — inilah wajah Tapak dari dekat, direkam oleh pengunjung, peneliti, dan komunitas sendiri.</p>
+
+            <div class="gallery-filter text-center">
+                <button class="filter-btn active" data-filter="semua">Semua</button>
+                <button class="filter-btn" data-filter="satwa">Satwa</button>
+                <button class="filter-btn" data-filter="aktivitas">Aktivitas</button>
+                <button class="filter-btn" data-filter="komunitas">Komunitas</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item komunitas aktivitas">
+                    <img src="assets/img/galeri-1.jpg" alt="Transformasi Mangrove">
+                    <div class="gallery-caption">
+                        <p><strong>Transformasi Lahan:</strong> Kanopi hijau hasil rehabilitasi swadaya warga PRENJAK sejak akhir 1990-an.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item satwa">
+                    <img src="assets/img/galeri-2.jpg" alt="Burung Air Kuntul">
+                    <div class="gallery-caption">
+                        <p><strong>Habitat Satwa:</strong> Salah satu dari 38 spesies burung yang menggantungkan hidupnya di Tapak.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item aktivitas">
+                    <img src="assets/img/galeri-3.jpg" alt="Susur Sungai dan Perahu">
+                    <div class="gallery-caption">
+                        <p><strong>Susur Sungai dan Perahu:</strong> Menjelajahi kanal menuju sisa daratan Pulau Tirang.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item komunitas aktivitas">
+                    <img src="assets/img/galeri-4.jpg" alt="Penanaman Bibit">
+                    <div class="gallery-caption">
+                        <p><strong>Tangan yang Menanam:</strong> Pengunjung dan komunitas bekerja sama menanam bibit pelindung pantai.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="kunjungan-kontak" id="kunjungan" style="padding: 100px 0; background-color: var(--hijau-lembut);">
+        <div class="container reveal">
+            <h2 class="section-title text-center">Rencanakan Kunjungan Anda</h2>
+            <p class="section-subtitle text-center">Jelajahi, pelajari, dan ikut menjaga Tapak tetap hijau bersama Komunitas PRENJAK.</p>
+
+            <div class="kunjungan-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 50px;">
+                <div class="info-praktis">
+                    <h3 style="color: var(--hijau-zamrud); margin-bottom: 25px; font-family: 'Montserrat'; font-size: 1.5rem;">Informasi Praktis</h3>
+                    <ul class="info-list">
+                        <li>
+                            <span class="info-icon">🕕</span>
+                            <div>
+                                <strong>Jam Operasional</strong>
+                                <p>06.00 – 18.00 WIB</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <strong>Lokasi</strong>
+                                <p>Dusun Tapak, Kelurahan Tugurejo, Kecamatan Tugu, Kota Semarang</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="info-icon">🌊</span>
+                            <div>
+                                <strong>Kondisi Perairan</strong>
+                                <p>Aktivitas bergantung pada pasang surut. <a href="https://maritim.bmkg.go.id/" target="_blank">Cek prakiraan BMKG →</a></p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="info-icon">👥</span>
+                            <div>
+                                <strong>Rombongan</strong>
+                                <p>Pelajar, mahasiswa, dan peneliti dipersilakan menghubungi pengelola.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tips-berkunjung">
+                    <h3 style="color: var(--hijau-zamrud); margin-bottom: 25px; font-family: 'Montserrat'; font-size: 1.5rem;">Tips Berkunjung</h3>
+                    <div class="tips-box">
+                        <ul>
+                            <li>Gunakan alas kaki tertutup yang nyaman untuk jalur jembatan kayu.</li>
+                            <li>Bawa topi, <em>sunblock</em>, dan air minum — sebagian besar jalur terbuka tanpa naungan penuh.</li>
+                            <li>Datang pagi hari untuk peluang pengamatan burung air terbaik.</li>
+                            <li><strong>Jaga kebersihan kawasan — bawa kembali sampah Anda.</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 50px; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Mangrove%20Tapak,%20Tugurejo,%20Semarang&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="form-container" style="margin-top: 50px; text-align: center; background: var(--putih); padding: 50px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+                <h3 style="color: var(--hijau-zamrud); font-family: 'Montserrat'; margin-bottom: 15px; font-size: 2rem;">Ikut Menjaga Tapak Tetap Hijau</h3>
+                <p style="margin-bottom: 40px; color: #555; font-size: 1.1rem; line-height: 1.6;">
+                    Tertarik mendukung penanaman mangrove, membawa rombongan riset, atau sekadar bertanya jadwal susur sungai dan perahu? Kami membuka komunikasi dan kolaborasi secara langsung.
+                </p>
+
+                <!-- Tombol CTA (WhatsApp & Instagram) -->
+                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                    
+                    <!-- Tombol WhatsApp -->
+                    <a href="https://wa.me/6289647477117?text=Halo%20Komunitas%20PRENJAK,%20saya%20pengunjung%20website%20Mangrove%20Tapak.%20Saya%20ingin%20berdiskusi%20terkait%20kunjungan/kegiatan..." target="_blank" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 30px; box-shadow: 0 4px 15px rgba(201, 123, 46, 0.3); margin: 0;">
+                        💬 Chat WhatsApp Pengelola
+                    </a>
+
+                    <!-- Tombol Instagram -->
+                    <a href="https://www.instagram.com/ekoeduwisata.mangrove_tapak" target="_blank" class="btn btn-instagram" style="font-size: 1.1rem; padding: 15px 30px; margin: 0;">
+                        📸 Jelajahi Instagram Kami
+                    </a>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wadah Lightbox Modal untuk Peta -->
+    <div id="lightbox-modal" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Eko Edu Wisata Mangrove Tapak.</p>
+            <p>Dikelola dengan bangga oleh <strong>Komunitas PRENJAK</strong>.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- Efek Navbar Scroll ---
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // --- Menu Hamburger (Mobile) ---
+        const menuToggle = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Tutup menu saat salah satu link diklik (khusus di HP)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // --- Slider Gambar Beranda ---
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+        
+        setInterval(() => {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }, 5000);
+
+        // --- Efek Scroll Reveal ---
+        const reveals = document.querySelectorAll('.reveal');
+        function revealElements() {
+            const windowHeight = window.innerHeight;
+            const elementVisible = 100;
+            
+            reveals.forEach((reveal) => {
+                const elementTop = reveal.getBoundingClientRect().top;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveal.classList.add('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', revealElements);
+        // Jalankan sekali saat halaman dimuat
+        revealElements(); 
+
+        // --- Filter Galeri dengan Efek Animasi Halus ---
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        // Berikan animasi awal saat halaman dimuat
+        galleryItems.forEach(item => item.classList.add('show-anim'));
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Hapus class active dari semua tombol
+                filterBtns.forEach(button => button.classList.remove('active'));
+                // Tambahkan class active ke tombol yang diklik
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    // Hapus class animasi untuk memicu ulang efek
+                    item.classList.remove('show-anim');
+
+                    if (filterValue === 'semua' || item.classList.contains(filterValue)) {
+                        item.classList.remove('hide');
+                        // Beri jeda kecil agar browser meregistrasi perubahan sebelum animasi berjalan
+                        setTimeout(() => {
+                            item.classList.add('show-anim');
+                        }, 50);
+                    } else {
+                        item.classList.add('hide');
+                    }
+                });
+            });
+        });
+
+
+        // --- Efek Angka Bergulir (Smart Counter untuk seluruh halaman) ---
+        const counters = document.querySelectorAll('.counter');
+        const counterObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = +counter.getAttribute('data-target');
+                    const isDecimal = counter.hasAttribute('data-decimal');
+                    const duration = 2000; // Durasi 2 detik
+                    const stepTime = 20; 
+                    const steps = duration / stepTime;
+                    const increment = target / steps;
+                    let current = 0;
+
+                    const updateCounter = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            counter.innerText = isDecimal ? target.toFixed(1) : Math.round(target);
+                            clearInterval(updateCounter);
+                        } else {
+                            counter.innerText = isDecimal ? current.toFixed(1) : Math.round(current);
+                        }
+                    }, stepTime);
+                    
+                    // Hentikan pantauan agar angka tidak mengulang dari nol saat di-scroll naik-turun
+                    observer.unobserve(counter);
+                }
+            });
+        }, { threshold: 0.5 }); // Memulai animasi saat 50% angka terlihat
+
+        counters.forEach(counter => {
+            counterObserver.observe(counter);
+        });
+
+        // --- Efek Muncul Berurutan (Staggered Fade-In) untuk Kotak Konservasi ---
+        const konservasiContainer = document.getElementById('konservasi-stagger-container');
+        const konservasiCards = document.querySelectorAll('.konservasi-stagger-card');
+
+        if (konservasiContainer) {
+            const konservasiObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Munculkan kotak satu per satu dengan jeda 200ms
+                        konservasiCards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('show');
+                            }, index * 200); 
+                        });
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            konservasiObserver.observe(konservasiContainer);
+        }
+
+        // Observer untuk mendeteksi saat layar tepat berada di seksi statistik
+        const urgencySection = document.querySelector('.urgency');
+        if (urgencySection) {
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting && !hasCounted) {
+                    startCounters();
+                    hasCounted = true; // Animasi hanya berjalan satu kali
+                }
+            }, { threshold: 0.5 }); // Animasi mulai saat 50% seksi sudah terlihat di layar
+            
+            observer.observe(urgencySection);
+        }
+
+        // --- Efek Animasi Fade In untuk Timeline ---
+        const timelineItems = document.querySelectorAll('.timeline-item');
+        
+        // Membuat Observer untuk memantau kapan timeline masuk ke layar
+        const timelineObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Tambahkan kelas 'show' saat elemen terlihat
+                    entry.target.classList.add('show');
+                    
+                    // Opsional: Hentikan observasi agar animasi hanya terjadi satu kali (tidak berulang saat di-scroll naik turun)
+                    observer.unobserve(entry.target); 
+                }
+            });
+        }, {
+            rootMargin: "0px 0px -50px 0px", // Animasi terpicu sedikit sebelum elemen benar-benar berada di tengah
+            threshold: 0.2 // Animasi dimulai saat 20% bagian dari item timeline terlihat
+        });
+
+        // Terapkan observer ke setiap elemen timeline-item
+        timelineItems.forEach(item => {
+            timelineObserver.observe(item);
+        });
+
+        // --- Efek Animasi Muncul Berurutan (Staggered Fade-In) untuk Navigasi Kartu ---
+        const staggerContainer = document.getElementById('stagger-container');
+        const staggerCards = document.querySelectorAll('.stagger-card');
+
+        if (staggerContainer) {
+            const staggerObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Jika area kartu terlihat, munculkan satu per satu dengan jeda 200ms
+                        staggerCards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('show');
+                            }, index * 200); // Kartu 1: 0ms, Kartu 2: 200ms, Kartu 3: 400ms
+                        });
+                        
+                        // Hentikan pemantauan agar animasi tidak berulang-ulang
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.3 // Animasi terpicu saat 30% bagian kartu sudah terlihat di layar
+            });
+
+            staggerObserver.observe(staggerContainer);
+        }
+
+        // --- Efek Pop-Up Berurutan untuk 7 Jenis Mangrove ---
+        const mangroveContainer = document.getElementById('mangrove-stagger-container');
+        const mangroveCards = document.querySelectorAll('.mangrove-stagger-card');
+
+        if (mangroveContainer) {
+            const mangroveObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Munculkan kartu satu per satu dengan jeda sangat cepat (150ms)
+                        mangroveCards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('show');
+                            }, index * 150); 
+                        });
+                        
+                        // Hentikan pemantauan agar animasi hanya berjalan sekali
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15 // Animasi mulai saat 15% bagian kotak pertama terlihat
+            });
+
+            mangroveObserver.observe(mangroveContainer);
+        }
+
+        // --- Efek Animasi untuk Profil Komunitas & Kutipan Warga ---
+        const ceritaAkhiranContainer = document.getElementById('cerita-akhiran-container');
+        const revealCard = document.querySelector('.reveal-card');
+        const revealQuote = document.querySelector('.reveal-quote');
+
+        if (ceritaAkhiranContainer) {
+            const ceritaAkhiranObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Munculkan kartu profil lebih dulu
+                        if(revealCard) revealCard.classList.add('show');
+                        
+                        // Munculkan kutipan warga 300ms kemudian agar bergantian
+                        if(revealQuote) {
+                            setTimeout(() => {
+                                revealQuote.classList.add('show');
+                            }, 300);
+                        }
+                        
+                        // Hentikan pemantauan
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.2 // Terpicu saat 20% area terlihat
+            });
+
+            ceritaAkhiranObserver.observe(ceritaAkhiranContainer);
+        }
+
+        // --- Lightbox Modal (dipakai bersama oleh Peta & Galeri Foto) ---
+        const lightboxModal = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const closeLightbox = document.querySelector('.close-lightbox');
+
+        function openLightbox(src, captionHTML = '') {
+            lightboxModal.classList.add('show-modal');
+            lightboxImg.src = src;
+            if (lightboxCaption) {
+                lightboxCaption.innerHTML = captionHTML;
+            }
+        }
+
+        function closeLightboxModal() {
+            lightboxModal.classList.remove('show-modal');
+        }
+
+        if (lightboxModal && lightboxImg) {
+            // Tutup lightbox saat tombol close (×) diklik
+            if (closeLightbox) {
+                closeLightbox.addEventListener('click', closeLightboxModal);
+            }
+
+            // Tutup lightbox saat area gelap di luar gambar diklik
+            lightboxModal.addEventListener('click', (e) => {
+                if (e.target === lightboxModal) {
+                    closeLightboxModal();
+                }
+            });
+
+            // Pemicu dari Peta Sebaran Kerapatan Mangrove (tanpa caption)
+            const petaTrigger = document.getElementById('peta-trigger');
+            if (petaTrigger) {
+                petaTrigger.addEventListener('click', () => {
+                    openLightbox(petaTrigger.src);
+                });
+            }
+
+            // Pemicu dari Galeri Foto (dengan caption)
+            const galleryImages = document.querySelectorAll('.gallery-item img');
+            galleryImages.forEach(img => {
+                img.style.cursor = 'zoom-in';
+                img.addEventListener('click', function () {
+                    const captionHTML = this.nextElementSibling ? this.nextElementSibling.innerHTML : '';
+                    openLightbox(this.src, captionHTML);
+                });
+            });
+        }
+    </script>
+    
+</body>
+</html>

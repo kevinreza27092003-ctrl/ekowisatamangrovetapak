@@ -1,0 +1,674 @@
+/* Variabel Palet Warna */
+:root {
+    --hijau-zamrud: #1F5C3F;
+    --hijau-lembut: #E8F0EA;
+    --cokelat-kayu: #6B4A32;
+    --biru-air: #2C5F73;
+    --jingga-senja: #C97B2E;
+    --putih: #FFFFFF;
+    --teks-gelap: #2C3E50;
+}
+
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--hijau-lembut);
+    color: var(--teks-gelap);
+    line-height: 1.7;
+    overflow-x: hidden; /* Mencegah geser horizontal */
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navigasi --- */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    transition: all 0.4s ease;
+    z-index: 1000;
+}
+
+header.scrolled {
+    background-color: var(--hijau-zamrud);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px 40px;
+}
+
+/* Penyesuaian Logo Baru */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--putih);
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-logo {
+    height: 35px;
+    width: auto;
+    border-radius: 50%; /* Membuat logo bulat (opsional) */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--putih);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--jingga-senja);
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    margin-top: 5px;
+    right: 0;
+    background: var(--jingga-senja);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* Tombol Hamburger untuk Mobile */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    height: 3px;
+    width: 25px;
+    background-color: var(--putih);
+    margin: 4px 0;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* --- Hero Section & Slider --- */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden; /* Agar gambar slider tidak meluber */
+}
+
+.hero-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out; /* Animasi fade halus */
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Nilai transparansi diturunkan menjadi 0.4 dan 0.5 */
+    background: linear-gradient(to bottom, rgba(31, 92, 63, 0.3), rgba(44, 95, 115, 0.4));
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: var(--putih);
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+/* Tombol */
+
+/* Tombol Instagram */
+.btn-instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: var(--putih);
+    box-shadow: 0 4px 15px rgba(220, 39, 67, 0.3);
+}
+
+.btn-instagram:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(220, 39, 67, 0.5);
+    color: var(--putih);
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    transition: transform 0.3s, background-color 0.3s;
+    margin: 10px;
+}
+
+.btn-primary {
+    background-color: var(--jingga-senja);
+    color: var(--putih);
+}
+
+.btn-primary:hover {
+    background-color: #a86523;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 2px solid var(--putih);
+    color: var(--putih);
+}
+
+.btn-outline:hover {
+    background-color: var(--putih);
+    color: var(--hijau-zamrud);
+    transform: translateY(-3px);
+}
+
+/* --- Seksi Statistik Urgensi --- */
+.urgency { padding: 80px 0 60px 0; background-color: var(--putih); text-align: center; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; margin-bottom: 40px; }
+.stat-card { background: var(--hijau-lembut); padding: 40px 20px; border-radius: 12px; border-bottom: 5px solid var(--jingga-senja); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.stat-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+.stat-card h3 { color: var(--jingga-senja); font-size: 3rem; line-height: 1; margin-bottom: 15px; }
+.stat-card p { color: var(--teks-gelap); font-size: 1rem; font-weight: 600; }
+.stats-footer { max-width: 800px; margin: 0 auto; font-size: 1.15rem; color: var(--cokelat-kayu); font-style: italic; line-height: 1.8; }
+
+/* --- Seksi Navigasi Kartu Ringkas --- */
+.quick-nav { padding: 40px 0 80px 0; background-color: var(--putih); }
+.nav-cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+.nav-card { background: var(--hijau-zamrud); color: var(--putih); padding: 30px; border-radius: 12px; text-decoration: none; text-align: center; transition: transform 0.3s ease, background-color 0.3s ease; }
+.nav-card:hover { transform: translateY(-5px); background: var(--biru-air); }
+/* Keadaan awal kartu (Tersembunyi dan di bawah) */
+.stagger-card {
+    opacity: 0;
+    transform: translateY(40px);
+    /* Transisi untuk animasi muncul */
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Keadaan akhir saat di-scroll (Muncul) */
+.stagger-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Memperhalus efek hover setelah kartu muncul */
+.nav-card.stagger-card.show:hover {
+    transform: translateY(-10px); /* Melayang sedikit lebih tinggi */
+    background: var(--biru-air);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15); /* Tambahan bayangan agar lebih 3D */
+}
+.nav-icon { font-size: 2.5rem; margin-bottom: 15px; }
+.nav-card h4 { font-size: 1.3rem; margin-bottom: 10px; color: var(--jingga-senja); }
+.nav-card p { font-size: 0.95rem; opacity: 0.9; }
+
+/* --- Seksi Cerita Tapak --- */
+.cerita-tapak { padding: 100px 0; background-color: var(--putih); }
+.text-center { text-align: center; }
+.cerita-intro { max-width: 800px; margin: 0 auto 50px auto; font-size: 1.15rem; color: var(--teks-gelap); line-height: 1.8; }
+.timeline { position: relative; max-width: 800px; margin: 0 auto 50px auto; padding-left: 20px; }
+.timeline::before { content: ''; position: absolute; top: 0; left: 28px; height: 100%; width: 4px; background-color: var(--hijau-lembut); border-radius: 2px; }
+/* Keadaan awal timeline (Tersembunyi dan sedikit turun) */
+.timeline-item { 
+    position: relative; 
+    margin-bottom: 30px; 
+    padding-left: 50px; 
+    opacity: 0; /* Transparan */
+    transform: translateY(40px); /* Bergeser ke bawah 40px */
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out; /* Animasi transisi */
+}
+
+/* Keadaan akhir saat di-scroll (Muncul dan kembali ke posisi asli) */
+.timeline-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Biarkan elemen timeline lainnya tetap seperti semula */
+.timeline-dot { position: absolute; top: 5px; left: 0; width: 20px; height: 20px; background-color: var(--jingga-senja); border-radius: 50%; border: 4px solid var(--putih); box-shadow: 0 0 0 2px var(--jingga-senja); z-index: 2; }
+.timeline-content h3 { color: var(--hijau-zamrud); font-size: 1.3rem; margin-bottom: 5px; }
+.timeline-content p { color: #555; font-size: 1rem; }
+.profil-komunitas { display: flex; justify-content: center; margin-bottom: 50px; }
+.profil-card { background: var(--hijau-lembut); padding: 30px; border-radius: 12px; max-width: 600px; text-align: center; border: 2px solid var(--hijau-zamrud); }
+/* Gaya untuk Foto Profil Komunitas */
+
+.profil-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover; /* Memastikan foto tidak gepeng */
+    border-radius: 50%; /* Membuat foto menjadi bulat sempurna */
+    border: 4px solid var(--hijau-zamrud); /* Memberikan bingkai hijau */
+    margin: 0 auto 20px auto; /* Membuat foto berada di tengah */
+    display: block;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profil-card h4 { color: var(--hijau-zamrud); font-size: 1.5rem; margin-bottom: 10px; }
+.kutipan-warga { max-width: 800px; margin: 0 auto 40px auto; font-size: 1.4rem; font-style: italic; color: var(--cokelat-kayu); text-align: center; padding: 30px; border-left: 5px solid var(--jingga-senja); border-right: 5px solid var(--jingga-senja); background-color: rgba(201, 123, 46, 0.05); border-radius: 8px; }
+/* --- Animasi Profil Komunitas (Elevate) --- */
+.profil-card.reveal-card {
+    opacity: 0;
+    transform: translateY(40px); /* Mulai dari bawah */
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out, box-shadow 0.3s ease;
+}
+
+.profil-card.reveal-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Animasi Kutipan Warga (Subtle Zoom) --- */
+.kutipan-warga.reveal-quote {
+    opacity: 0;
+    transform: scale(0.9); /* Sedikit mengecil di awal */
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.kutipan-warga.reveal-quote.show {
+    opacity: 1;
+    transform: scale(1); /* Membesar ke ukuran normal */
+}
+.cerita-penutup { max-width: 800px; margin: 0 auto; font-size: 1.15rem; font-weight: 600; color: var(--hijau-zamrud); }
+
+/* --- Seksi Jelajahi Kawasan --- */
+.jelajah { padding: 100px 0; background-color: var(--hijau-lembut); }
+.activity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+.activity-card { background: var(--putih); padding: 40px 30px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); transition: transform 0.3s ease; border-top: 4px solid var(--biru-air); }
+.activity-card:hover { transform: translateY(-10px); }
+.activity-icon { font-size: 3rem; margin-bottom: 20px; }
+.activity-card h3 { color: var(--hijau-zamrud); margin-bottom: 15px; }
+.btn-text { display: inline-block; margin-top: 20px; color: var(--jingga-senja); font-weight: 700; text-decoration: none; transition: color 0.3s; }
+.btn-text:hover { color: var(--cokelat-kayu); }
+.info-box { margin: 50px auto 0 auto; max-width: 800px; background-color: rgba(201, 123, 46, 0.1); border-left: 5px solid var(--jingga-senja); padding: 30px; border-radius: 8px; text-align: center; }
+.info-box h4 { color: var(--jingga-senja); font-size: 1.2rem; margin-bottom: 10px; }
+.btn-outline-dark { border: 2px solid var(--cokelat-kayu); color: var(--cokelat-kayu); margin-top: 15px; display: inline-block; padding: 10px 20px; border-radius: 5px; text-decoration: none;}
+.btn-outline-dark:hover { background-color: var(--cokelat-kayu); color: var(--putih); }
+
+/* --- Seksi Konservasi & Data --- */
+.konservasi { padding: 100px 0; background-color: var(--biru-air); color: var(--putih); }
+.data-split { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px; margin-top: 50px; }
+.data-box { background-color: rgba(255, 255, 255, 0.1); padding: 40px; border-radius: 12px; }
+
+/* Keadaan awal kotak konservasi (Tersembunyi dan di bawah) */
+.konservasi-stagger-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* Keadaan akhir saat di-scroll (Muncul) */
+.konservasi-stagger-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.krisis-box h3, .hayati-box h3 { color: var(--jingga-senja); margin-bottom: 20px; font-size: 1.8rem; }
+.krisis-box p { font-size: 1.15rem; line-height: 1.8; }
+.krisis-box strong { color: var(--jingga-senja); font-size: 1.3rem; }
+.bird-stats { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; margin-top: 25px; }
+.b-stat { text-align: center; background: var(--hijau-zamrud); padding: 15px; border-radius: 8px; flex: 1; min-width: 80px; font-size: 0.9rem; }
+.b-stat span { display: block; font-size: 2rem; font-weight: 800; color: var(--jingga-senja); line-height: 1; margin-bottom: 5px; }
+.mt-15 { margin-top: 15px; }
+
+/* Galeri Flora Mangrove */
+.mangrove-gallery {
+    margin-top: 60px;
+    background-color: rgba(0, 0, 0, 0.15); /* Latar transparan gelap agar menyatu dengan Biru Air */
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.mangrove-gallery h3 {
+    color: var(--putih);
+    margin-bottom: 30px;
+    font-size: 1.8rem;
+}
+
+.mangrove-grid {
+    display: grid;
+    /* Grid akan menyesuaikan otomatis, minimal lebar 140px per kartu */
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+}
+
+.m-card {
+    background: var(--putih);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    /* Transisi dipindah ke bawah agar bisa digabung */
+}
+
+/* Keadaan awal kartu mangrove (Transparan dan sedikit mengecil di bawah) */
+.mangrove-stagger-card {
+    opacity: 0;
+    transform: translateY(30px) scale(0.9);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out, box-shadow 0.3s ease;
+}
+
+/* Keadaan akhir saat muncul (Normal) */
+.mangrove-stagger-card.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Efek Hover dipertahankan setelah kartu muncul */
+.mangrove-stagger-card.show:hover {
+    transform: translateY(-8px) scale(1);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.m-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid var(--jingga-senja);
+}
+
+.m-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.m-card p {
+    padding: 12px 5px;
+    color: var(--hijau-zamrud);
+    font-weight: 700;
+    font-style: italic;
+    font-size: 0.85rem;
+    margin: 0;
+    line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+    .mangrove-gallery {
+        padding: 25px 15px;
+    }
+    .mangrove-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 kolom untuk layar HP */
+    }
+}
+
+.mangrove-note { font-size: 0.95rem; opacity: 0.8; }
+
+/* --- Seksi Galeri --- */
+.galeri { padding: 100px 0; background-color: var(--putih); }
+.gallery-filter { margin-bottom: 40px; }
+.filter-btn { background-color: transparent; border: 2px solid var(--hijau-zamrud); color: var(--hijau-zamrud); padding: 8px 20px; margin: 0 5px 10px 5px; border-radius: 50px; cursor: pointer; font-weight: 600; font-family: 'Open Sans', sans-serif; transition: all 0.3s ease; }
+.filter-btn:hover, .filter-btn.active { background-color: var(--hijau-zamrud); color: var(--putih); }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.gallery-item { position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.4s ease, opacity 0.4s ease; }
+.gallery-item img { width: 100%; height: 300px; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.gallery-item:hover img { transform: scale(1.1); }
+.gallery-caption { position: absolute; bottom: -100%; left: 0; width: 100%; padding: 20px; background: linear-gradient(to top, rgba(31, 92, 63, 0.95), rgba(31, 92, 63, 0.6) 80%, transparent); color: var(--putih); transition: bottom 0.4s ease; }
+.gallery-item:hover .gallery-caption { bottom: 0; }
+.gallery-caption p { font-size: 0.95rem; margin: 0; line-height: 1.5; }
+.gallery-caption strong { color: var(--jingga-senja); display: block; margin-bottom: 5px; }
+.gallery-item.hide { display: none; }
+/* Animasi Transisi Halus untuk Galeri */
+.gallery-item.show-anim {
+    animation: fadeInScale 0.6s ease forwards;
+}
+
+@keyframes fadeInScale {
+    0% { opacity: 0; transform: scale(0.85); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* Memperbaiki tampilan teks di dalam lightbox galeri */
+#lightbox-caption p {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+}
+#lightbox-caption strong {
+    color: var(--jingga-senja);
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Info Kunjungan */
+.info-list { list-style: none; margin-top: 30px; }
+.info-list li { display: flex; align-items: flex-start; margin-bottom: 30px; }
+.info-icon { font-size: 2.5rem; margin-right: 20px; line-height: 1; }
+.info-list strong { display: block; font-size: 1.2rem; color: var(--hijau-zamrud); margin-bottom: 5px; }
+.info-list p { color: var(--teks-gelap); }
+.info-list a { color: var(--jingga-senja); font-weight: 600; text-decoration: none; }
+.info-list a:hover { text-decoration: underline; }
+.tips-box { background-color: var(--hijau-lembut); padding: 40px; border-radius: 12px; border-top: 5px solid var(--cokelat-kayu); margin-top: 30px; height: 100%; }
+.tips-box ul { padding-left: 20px; }
+.tips-box li { margin-bottom: 20px; font-size: 1.05rem; }
+
+/* Animasi Scroll Reveal */
+.reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s ease-out; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* Footer */
+footer { background-color: #123524; color: rgba(255, 255, 255, 0.7); text-align: center; padding: 30px 20px; font-size: 0.9rem; }
+footer strong { color: var(--putih); }
+
+/* =========================================
+   PENGATURAN RESPONSIF (UNTUK HP & TABLET)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Navigasi & Hamburger Menu */
+    header {
+        padding: 15px 20px;
+        background-color: var(--hijau-zamrud);
+    }
+    
+    .menu-toggle {
+        display: flex; /* Munculkan ikon hamburger di HP */
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 65px;
+        left: -100%; /* Sembunyikan menu di luar layar */
+        flex-direction: column;
+        background-color: var(--hijau-zamrud);
+        width: 100%;
+        text-align: center;
+        transition: 0.4s ease;
+        padding: 20px 0;
+        box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+        gap: 0;
+    }
+
+    .nav-links.active {
+        left: 0; /* Menu muncul saat tombol ditekan */
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    /* Penyesuaian Teks Hero */
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    /* Penyesuaian Form & Grid */
+    .kunjungan-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .form-container {
+        padding: 30px 20px;
+    }
+
+    /* Penyesuaian Timeline */
+    .timeline::before {
+        left: 20px;
+    }
+    .timeline-item {
+        padding-left: 40px;
+    }
+    .timeline-dot {
+        width: 16px;
+        height: 16px;
+        left: 3px;
+    }
+}
+
+/* --- Gaya Peta Konservasi --- */
+.peta-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 4px solid var(--hijau-lembut);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    cursor: zoom-in; /* Mengubah kursor jadi ikon kaca pembesar */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.peta-img:hover {
+    transform: scale(1.03); /* Sedikit membesar saat disentuh mouse */
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+    border-color: var(--jingga-senja);
+}
+
+/* --- Gaya Lightbox Modal (Mode Layar Penuh) --- */
+.lightbox {
+    display: none; /* Disembunyikan secara default */
+    position: fixed;
+    z-index: 2000; /* Memastikan berada di atas segalanya, termasuk navbar */
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); /* Latar hitam pekat transparan */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.lightbox.show-modal {
+    display: block;
+    opacity: 1;
+}
+
+.lightbox-content {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 80vh; /* Agar tidak terpotong layar */
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+    animation: zoomIn 0.4s ease;
+}
+
+@keyframes zoomIn {
+    from {transform: scale(0.8)} 
+    to {transform: scale(1)}
+}
+
+.close-lightbox {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: var(--putih);
+    font-size: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.close-lightbox:hover {
+    color: var(--jingga-senja);
+}
+
+#lightbox-caption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    text-align: center;
+    color: var(--putih);
+    padding: 15px 0;
+    font-size: 1.1rem;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 1px;
+}
